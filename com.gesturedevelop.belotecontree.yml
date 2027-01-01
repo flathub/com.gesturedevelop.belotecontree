@@ -22,12 +22,12 @@ modules:
       - ln -s /app/lib/belotecontree/belotecontree /app/bin/belotecontree
     sources:
       - type: archive
-        url: https://belotecontree.gesturedevelop.com/belotecontree-0.9.20-x86-64.tar.xz
-        sha256: d8b184ec2cf200dd66ce344642ed6de0655ba074f9ed5dec5183d2f69df0cf21
+        url: https://belotecontree.gesturedevelop.com/belotecontree-0.9.21-x86-64.tar.xz
+        sha256: 5404c1deb45602f7bd89a792b228e1ff33b9560f80207abd76238061e386e0ba
         only-arches:
           - x86_64
       - type: archive
-        url: https://belotecontree.gesturedevelop.com/belotecontree-0.9.20-arm64.tar.xz
-        sha256: d288b904155bfd8d52a270e0525694117abde753eb10c4cca468f8b8523eed00
+        url: https://belotecontree.gesturedevelop.com/belotecontree-0.9.21-arm64.tar.xz
+        sha256: 47d14c8bcaf6d5c5c0987cccaa8a7ae02a2c73d6a91c29d0fa0ada73ba0339c5
         only-arches:
           - aarch64
